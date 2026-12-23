@@ -4,7 +4,7 @@ Piattaforma web di e-commerce sviluppata per la vendita online dei prodotti dell
 Progetto scolastico realizzato in **5ª superiore** in un team di 2 persone, con architettura **PHP + MySQL/MariaDB** e gestione degli accessi tramite **sessioni PHP**.
 
 > 🌐 **Demo Live:** *(inserisci qui il tuo link appena il DNS è attivo, es. `https://tuonomesito.altervista.org`)*  
-> 📄 **Documentazione:** [Presentazione del progetto (PDF)](docs/presentazione.pdf)
+> 📄 **Documentazione:** [Presentazione del progetto](https://canva.link/vppu4w0fcpidql8)
 
 ---
 
@@ -49,11 +49,3 @@ Database relazionale **MySQL / MariaDB** (motore `InnoDB`, codifica `utf8mb4_gen
 - **Database:** MySQL / MariaDB (`agrarioecom.sql`).
 - **Frontend:** HTML5 e CSS3.
 - **Ambiente di sviluppo locale:** XAMPP (Apache + phpMyAdmin).
-
----
-
-## 💻 Come Avviare il Progetto in Locale (XAMPP)
-
-1. **Clona la repository** dentro la cartella `htdocs` di XAMPP:
-   ```bash
-   git clone [https://github.com/jatinrai1/agrario-ecom.git](https://github.com/jatinrai1/agrario-ecom.git)
