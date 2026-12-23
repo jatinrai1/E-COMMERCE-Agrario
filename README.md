@@ -3,7 +3,7 @@
 Piattaforma web di e-commerce sviluppata per la vendita online dei prodotti dell'Istituto Aicardi (piante aromatiche: rosmarino, salvia, menta e basilico).  
 Progetto scolastico realizzato in **5ª superiore** in un team di 2 persone, con architettura **PHP + MySQL/MariaDB** e gestione degli accessi tramite **sessioni PHP**.
 
-> 🌐 **Demo Live:** *(inserisci qui il tuo link appena il DNS è attivo, es. `https://tuonomesito.altervista.org`)*  
+> 🌐 **Demo Live:** *[http://agrarioecom.altervista.org/](http://agrarioecom.altervista.org/)*  
 > 📄 **Documentazione:** [Presentazione del progetto](https://canva.link/vppu4w0fcpidql8)
 
 ---
