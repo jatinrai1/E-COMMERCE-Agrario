@@ -3,8 +3,28 @@
 Piattaforma web di e-commerce sviluppata per la vendita online dei prodotti dell'Istituto Aicardi (piante aromatiche: rosmarino, salvia, menta e basilico).  
 Progetto scolastico realizzato in **5ª superiore** in un team di 2 persone, con architettura **PHP + MySQL/MariaDB** e gestione degli accessi tramite **sessioni PHP**.
 
-> 🌐 **Demo Live:** *[http://agrarioecom.altervista.org/](http://agrarioecom.altervista.org/)*  
+> 🌐 **Demo Live:** [http://agrarioecom.altervista.org/](http://agrarioecom.altervista.org/)  
 > 📄 **Documentazione:** [Presentazione del progetto](https://canva.link/vppu4w0fcpidql8)
+
+---
+
+## 🔑 Credenziali Demo (per testare la piattaforma)
+
+Per provare subito le funzionalità del sito senza dover creare un nuovo account:
+
+| Ruolo | Email | Password |
+| :--- | :--- | :--- |
+| **Amministratore** | `admin@esempio.it` | `admin123` |
+| **Cliente** | `luca.verdi@esempio.it` | `test1234` |
+
+*(Il database presente nella repository contiene esclusivamente dati fittizi di prova.)*
+
+---
+
+## 🌍 Ambiente Locale vs Demo Online
+
+- **Su GitHub (ambiente locale):** il codice sorgente presente in questa repository è configurato per funzionare in locale tramite **XAMPP** (`localhost`, utente `root`, database `agrarioecom`), così da poter essere scaricato e testato facilmente sul proprio computer.
+- **Online (Altervista):** la demo live è pubblicata su **Altervista** con un database MySQL ospitato sull'hosting e le relative credenziali di produzione configurate direttamente lato server (non incluse su GitHub per motivi di sicurezza).
 
 ---
 
